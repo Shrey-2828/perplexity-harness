@@ -1,0 +1,83 @@
+[
+    {
+        "model": "Qwen/Qwen2.5-0.5B",
+        "precision": "fp16",
+        "cross_entropy": 2.444131103334244,
+        "perplexity": 11.520535094153013,
+        "bits_per_byte": 0.8134916137021618,
+        "total_tokens": 299077,
+        "evaluation_time_sec": 114.29710841178894
+    },
+    {
+        "model": "Qwen/Qwen2.5-0.5B",
+        "precision": "int8",
+        "cross_entropy": 2.4494092340732463,
+        "perplexity": 11.581502740627991,
+        "bits_per_byte": 0.815248358700965,
+        "total_tokens": 299077,
+        "evaluation_time_sec": 547.3046810626984
+    },
+    {
+        "model": "Qwen/Qwen2.5-0.5B",
+        "precision": "int4",
+        "cross_entropy": 2.551278539202109,
+        "perplexity": 12.82348863902326,
+        "bits_per_byte": 0.8491539971108468,
+        "total_tokens": 299077,
+        "evaluation_time_sec": 448.4145665168762
+    },
+    {
+        "model": "Qwen/Qwen2.5-1.5B",
+        "precision": "fp16",
+        "cross_entropy": 2.1004642813311354,
+        "perplexity": 8.169962193079336,
+        "bits_per_byte": 0.6991073741555116,
+        "total_tokens": 299077,
+        "evaluation_time_sec": 287.468248128891
+    },
+    {
+        "model": "Qwen/Qwen2.5-1.5B",
+        "precision": "int8",
+        "cross_entropy": 2.106109087387643,
+        "perplexity": 8.216210453574893,
+        "bits_per_byte": 0.7009861614192879,
+        "total_tokens": 299077,
+        "evaluation_time_sec": 875.7011187076569
+    },
+    {
+        "model": "Qwen/Qwen2.5-1.5B",
+        "precision": "int4",
+        "cross_entropy": 2.1671231474166737,
+        "perplexity": 8.733123956951404,
+        "bits_per_byte": 0.721293757064966,
+        "total_tokens": 299077,
+        "evaluation_time_sec": 761.2081575393677
+    },
+    {
+        "model": "Qwen/Qwen2.5-3B",
+        "precision": "fp16",
+        "cross_entropy": 1.960324156920762,
+        "perplexity": 7.101628734188374,
+        "bits_per_byte": 0.6524638795428472,
+        "total_tokens": 299077,
+        "evaluation_time_sec": 902.5640382766724
+    },
+    {
+        "model": "Qwen/Qwen2.5-3B",
+        "precision": "int8",
+        "cross_entropy": 1.9690204492750147,
+        "perplexity": 7.163655886073209,
+        "bits_per_byte": 0.6553583072970851,
+        "total_tokens": 299077,
+        "evaluation_time_sec": 1417.8091287612915
+    },
+    {
+        "model": "Qwen/Qwen2.5-3B",
+        "precision": "int4",
+        "cross_entropy": 2.0135198335360727,
+        "perplexity": 7.489633268670403,
+        "bits_per_byte": 0.6701692459827788,
+        "total_tokens": 299077,
+        "evaluation_time_sec": 1253.2807791233063
+    }
+]
