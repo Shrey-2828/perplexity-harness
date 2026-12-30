@@ -71,6 +71,14 @@ python src/generate_charts.py
 
 ---
 
+## Detailed Audit Report & Dashboard
+
+For a deeper understanding of the task, methodology, empirical findings, and analysis, please refer to:
+- **Detailed Audit Report**: [`report/perplexity_audit_report.md`](report/perplexity_audit_report.md) — Comprehensive write-up following evaluation protocols.
+- **Interactive Web Dashboard**: [`report/Perplexity & Quantization Audit Dashboard.html`](report/Perplexity%20&%20Quantization%20Audit%20Dashboard.html) — Open this file in your browser to explore charts and metrics interactively.
+
+---
+
 ## References
 - Chip Huyen, *Designing Machine Learning Systems* (Chapter 3: Data Engineering & Evaluation Protocol).
 - Hugging Face Transformers & Datasets.

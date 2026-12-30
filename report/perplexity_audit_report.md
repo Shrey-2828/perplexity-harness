@@ -1,4 +1,4 @@
-# Perplexity Harness & Quantization Audit Report (Chapter 3)
+# Perplexity Harness & Quantization Audit Report
 
 ## 1. Project Overview
 
